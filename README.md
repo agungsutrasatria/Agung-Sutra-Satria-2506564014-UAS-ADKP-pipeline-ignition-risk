@@ -1,4 +1,4 @@
-# 🔥 Prediksi Risiko Penyalaan pada Kecelakaan Pipa Cairan Berbahaya
+# Agung Sutra Satria-2506564014 UAS ADKP 🔥 Prediksi Risiko Penyalaan pada Kecelakaan Pipa Cairan Berbahaya
 
 Tugas Pengganti UAS (individu): Pemodelan Berbasis Python · Domain *Process Safety*
 
